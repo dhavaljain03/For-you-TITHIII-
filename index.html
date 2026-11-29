@@ -75,23 +75,35 @@
     object-fit: cover;
     border-radius: 7px;
     display: block;
-  }
+  }=
 
-  @media (max-width: 1120px) {
-    body { justify-content: space-between; padding: 12px 8px 16px; }
-    .side-photos {
-      position: static;
-      transform: none;
-      grid-template-columns: repeat(6, 1fr);
-      gap: 6px;
-      width: 100%;
-      max-width: 480px;
-      margin: 0 auto;
+ @media (max-width: 1120px) {
+    #c {
+      width: 58vw !important;
+      max-width: 240px;
+      height: auto !important;
     }
-    .side-left { order: -1; margin-bottom: 6px; }
-    .side-right { order: 3; margin-top: 12px; }
-    .photo-card { padding: 2px; border-radius: 7px; }
-    .photo-card img { border-radius: 5px; }
+    .side-photos {
+      position: fixed;
+      top: 50%;
+      transform: translateY(-50%);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      width: 17vw;
+      max-width: 82px;
+      z-index: 1;
+      pointer-events: none;
+    }
+    .side-left { left: 8px; }
+    .side-right { right: 8px; }
+    .photo-card {
+      padding: 2px;
+      border-radius: 8px;
+    }
+    .photo-card img {
+      border-radius: 6px;
+    }
   }
 </style>
 </head>
