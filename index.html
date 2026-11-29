@@ -78,7 +78,20 @@
   }
 
   @media (max-width: 1120px) {
-    .side-photos { display: none; }
+    body { justify-content: space-between; padding: 12px 8px 16px; }
+    .side-photos {
+      position: static;
+      transform: none;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 6px;
+      width: 100%;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+    .side-left { order: -1; margin-bottom: 6px; }
+    .side-right { order: 3; margin-top: 12px; }
+    .photo-card { padding: 2px; border-radius: 7px; }
+    .photo-card img { border-radius: 5px; }
   }
 </style>
 </head>
